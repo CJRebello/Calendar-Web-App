@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Calendar</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous">
+  <link rel="stylesheet" href="styles/index.css">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+  <link rel="icon" href="data:,">
+  <script src="scripts/indexScripts/canvasScript.js"></script>
+  <script src="scripts/indexScripts/indexScript.js"></script>
+  <script type="module" src="scripts/indexScripts/apiScript.js"></script>
+  <script src="scripts/indexScripts/darkMode.js"></script>
+  <script src="scripts/holiday/mainScript.js"></script>
+</head>
+
+<body class="bg-dark">
+  <!-- Logo -->
+  <h1>
+    <img id="logo" src="images/force-pushers.png" alt="Company logo, top left, calendar that reads force pushers">
+  </h1>
+  <a href="profile.html" id="profile-button" class="btn btn-light" aria-label="Profile">
+    <i class="fa-solid fa-user"></i>
+  </a>
+
+  <a href="settings.html" id="settings-button" class="btn btn-light" aria-label="Settings">
+    <i class="fa-solid fa-cog"></i>
+  </a>
+
+  <a href="support.html" id="support-button" class="btn btn-light" aria-label="Support">
+    <i class="fa-solid fa-circle-question"></i>
+  </a>
+
+  <!-- Add Report button -->
+  <a href="report.html" id="report-button" class="btn btn-light" aria-label="Report">
+    <i class="fa-solid fa-file-alt"></i>
+  </a>
+
+  <div class="calendar-container">
+    <h2 class="calendar-header">
+      <span id="prevMonth" class="month-nav" tabindex="0">&lt;</span>
+      <span id="monthDisplay"></span>
+      <span id="nextMonth" class="month-nav" tabindex="0">&gt;</span>
+    </h2>
+
+    <table class="calendar-table">
+      <thead>
+        <tr>
+          <th class="weekDay">Sunday</th>
+          <th class="weekDay">Monday</th>
+          <th class="weekDay">Tuesday</th>
+          <th class="weekDay">Wednesday</th>
+          <th class="weekDay">Thursday</th>
+          <th class="weekDay">Friday</th>
+          <th class="weekDay">Saturday</th>
+        </tr>
+      </thead>
+      <tbody id="calendarBody"></tbody>
+    </table>
+  </div>
+
+  <div class="side-panels">
+    <aside class="panel">
+      
+      <h3>Upcoming Week</h3>
+      <ul id="upcoming-week">
+      </ul>
+    </aside>
+
+    <aside class="panel">
+
+      <h3>Today in History</h3>
+      <ul id="events-container">
+      </ul>
+      <a href="https://www.history.com/this-day-in-history/">More Events</a>
+    </aside>
+
+    <!-- <aside class="panel">
+      <a href="report.html">
+        <h3>Report</h3>
+      </a>
+    </aside> -->
+  </div>
+  <div id="dayModal" class="modal">
+    <div class="modal-header">
+      <button id="backButton" class="back-btn">Back</button>
+      <h2 id="modalDate">Events</h2>
+      <!-- <h2 id="modalDate">&nbsp;</h2> -->
+    </div>
+    <div id="hourlyView"></div>
+  </div>
+  
+  
+  
+</body>
+
+</html>
+

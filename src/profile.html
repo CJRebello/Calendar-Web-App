@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Profile</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous">
+  <link rel="stylesheet" href="styles/shared.css">
+  <script src="scripts/settingsScripts/mainScript.js"></script>
+  <script src="scripts/indexScripts/darkMode.js"></script>
+  <script src="scripts/indexScripts/indexScript.js"></script>
+  <script src="scripts/profileScripts/importExport.js"></script>
+  <script src="scripts/profileScripts/profileScript.js"></script>
+</head>
+
+<body>
+  <a href="index.html" class="btn btn-light back-button">
+    <i class="fas fa-arrow-left"></i> Back
+  </a>
+  <h1 class="text-center desktop-only" id="profile-header">Profile - Guest</h1>
+  <h1 class="text-center mobile-only" id="profile-header-mobile">Profile</h1>
+  <div class="container">
+    <form>
+      <div class="mb-3">
+        <label for="username" class="form-label desktop-only">Username</label>
+        <label for="username" class="form-label mobile-only">User</label>
+        <input type="text" class="form-control" id="username" placeholder="Enter Username (Max Length 12)" maxlength="12">
+      </div>
+      <div class="mb-3">
+        <label for="birthday" class="form-label desktop-only">Birthday</label>
+        <label for="birthday" class="form-label mobile-only">DOB</label>
+        <input 
+          type="text" 
+          class="form-control" 
+          id="birthday" 
+          name="birthday" 
+          placeholder = "mm-dd-yyyy" 
+          pattern="^(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])-(19|20)\d{2}$" 
+          maxlength="10">
+      </div>
+      <div id="import-form">
+        <label for="import-file" class="desktop-only">Import / Export Events</label>
+        <label for="import-file" class="mobile-only">Import/Export</label>
+        <button id="export" type="button">Export</button>
+        <button id="import" type="button">Import</button>
+        <input type="file" name="import-file" id="import-file">
+      </div>
+      <button type="submit" class="btn btn-primary desktop-only" id="save">Save Changes</button>
+      <button type="submit" class="btn btn-primary mobile-only" id="save-mobile">Save</button>
+    </form>
+  </div>
+</body>
+</html>

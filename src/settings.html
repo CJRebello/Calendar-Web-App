@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Settings</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous">
+  <link rel="stylesheet" href="styles/shared.css">
+</head>
+
+<body class="bg-dark">
+  <a href="index.html" class="btn btn-light back-button">
+    <i class="fas fa-arrow-left"></i> Back
+  </a>
+  <h1 class="text-center desktop-only">Settings</h1>
+  <h1 class="text-center mobile-only">Settings ⚙️</h1>
+  
+  <div class="container">
+    <h2 class="desktop-only mt-4">General ⚙️</h2>
+    <h2 class="mobile-only mt-4">General Settings ⚙️</h2>
+    <form>
+      <div class="mb-3">
+        <label for="num_results" class="form-label">
+          <span class="desktop-only">Number of Results per Page for Today in History (Max 10)</span>
+          <span class="mobile-only">Results per Page (Max 10)</span>
+        </label>
+        <input type="text" class="form-control" id="num_results" placeholder="Enter Number of Results per Page for Today in History (Max 10)">
+      </div>
+      <div class="mb-3">
+        <label for="topic" class="form-label">
+          <span class="desktop-only">Topic for Today in History (Optional)</span>
+          <span class="mobile-only">Topic (Optional)</span>
+        </label>
+        <input type="text" class="form-control" id="topic" placeholder="Enter Topic for Today in History (Optional)">
+      </div>
+      <div class="mb-3">
+        <label class="form-label">
+          <span class="desktop-only">Dark Mode</span>
+          <span class="mobile-only">Dark</span>
+        </label>
+        <div class="form-check form-switch">
+          <input class="form-check-input" type="checkbox" id="darkModeToggle">
+          <label class="form-check-label" for="darkModeToggle">Enable Dark Mode</label>
+        </div>
+      </div>
+      <h2 class="desktop-only mt-4">Holiday Settings 🎉</h2>
+      <h2 class="mobile-only mt-4">Holidays 🎉</h2>
+      <div class="mb-3">
+        <label class="form-label">
+          <span class="desktop-only">Show Holidays on Calendar</span>
+          <span class="mobile-only">Show Holidays</span>
+        </label>
+        <div class="form-check form-switch">
+          <input class="form-check-input" type="checkbox" id="showHolidaysToggle">
+          <label class="form-check-label" for="showHolidaysToggle">Enable Holiday Display</label>
+        </div>
+      </div>
+      <div class="mb-3">
+        <label for="holidayFilter" class="form-label">
+          <span class="desktop-only">Filter US Holiday Type</span>
+          <span class="mobile-only">US Holiday Type</span>
+        </label>
+        <select class="form-select" id="holidayFilter">
+          <option value="federal">Federal Holidays</option>
+          <option value="local">Non-Federal Local Holidays</option>
+          <option value="both" selected>Federal and Local Holidays</option>
+          <option value="all">All Holidays</option>
+        </select>
+      </div>
+      <div class="mb-3" id="holidayStateGroup" hidden>
+        <label for="holidayState" class="form-label">State for local holidays</label>
+        <select class="form-select" id="holidayState" required disabled>
+          <option value="">Choose a state</option>
+          <option value="US-AL">Alabama</option>
+          <option value="US-AK">Alaska</option>
+          <option value="US-AZ">Arizona</option>
+          <option value="US-AR">Arkansas</option>
+          <option value="US-CA">California</option>
+          <option value="US-CO">Colorado</option>
+          <option value="US-CT">Connecticut</option>
+          <option value="US-DE">Delaware</option>
+          <option value="US-DC">District of Columbia</option>
+          <option value="US-FL">Florida</option>
+          <option value="US-GA">Georgia</option>
+          <option value="US-HI">Hawaii</option>
+          <option value="US-ID">Idaho</option>
+          <option value="US-IL">Illinois</option>
+          <option value="US-IN">Indiana</option>
+          <option value="US-IA">Iowa</option>
+          <option value="US-KS">Kansas</option>
+          <option value="US-KY">Kentucky</option>
+          <option value="US-LA">Louisiana</option>
+          <option value="US-ME">Maine</option>
+          <option value="US-MD">Maryland</option>
+          <option value="US-MA">Massachusetts</option>
+          <option value="US-MI">Michigan</option>
+          <option value="US-MN">Minnesota</option>
+          <option value="US-MS">Mississippi</option>
+          <option value="US-MO">Missouri</option>
+          <option value="US-MT">Montana</option>
+          <option value="US-NE">Nebraska</option>
+          <option value="US-NV">Nevada</option>
+          <option value="US-NH">New Hampshire</option>
+          <option value="US-NJ">New Jersey</option>
+          <option value="US-NM">New Mexico</option>
+          <option value="US-NY">New York</option>
+          <option value="US-NC">North Carolina</option>
+          <option value="US-ND">North Dakota</option>
+          <option value="US-OH">Ohio</option>
+          <option value="US-OK">Oklahoma</option>
+          <option value="US-OR">Oregon</option>
+          <option value="US-PA">Pennsylvania</option>
+          <option value="US-RI">Rhode Island</option>
+          <option value="US-SC">South Carolina</option>
+          <option value="US-SD">South Dakota</option>
+          <option value="US-TN">Tennessee</option>
+          <option value="US-TX">Texas</option>
+          <option value="US-UT">Utah</option>
+          <option value="US-VT">Vermont</option>
+          <option value="US-VA">Virginia</option>
+          <option value="US-WA">Washington</option>
+          <option value="US-WV">West Virginia</option>
+          <option value="US-WI">Wisconsin</option>
+          <option value="US-WY">Wyoming</option>
+        </select>
+      </div>
+      <button type="submit" class="btn btn-primary desktop-only">Save Changes</button>
+      <button type="submit" class="btn btn-primary mobile-only">Save</button>
+      <button type="button" class="btn btn-danger" id="clear-events-btn">Clear All Events</button>
+    </form>
+  </div>
+  <script src="scripts/settingsScripts/mainScript.js"></script>
+</body>
+</html>

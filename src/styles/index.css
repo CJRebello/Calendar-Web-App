@@ -1,0 +1,508 @@
+#profile-button {
+    color: #000;
+}
+#settings-button {
+    color: #000;
+}
+#support-button {
+    color: #000;
+}
+#report-button {
+    color: #000;
+}
+
+.calendar-container {
+    width: 95vw;
+    margin: 0 auto;
+    padding-left: 21vw;
+}
+
+.calendar-header {
+    margin-bottom: 10px;
+    padding-top: 10px;
+    text-align: left;
+}
+
+.calendar-table {
+    table-layout: fixed;
+    border-collapse: collapse;
+    width: 100%;
+    height: 93vh;
+    background-color: transparent;
+}
+
+.calendar-table th {
+    border: 4px solid;
+    text-align: center;
+}
+
+.calendar-table td {
+    border: 4px solid;
+}
+
+.calendar-cell {
+    position: relative;
+    height: 14vh; 
+}
+
+.event {
+    position: absolute;
+    left: 32px;
+    right: 4px;
+    height: 2vh; 
+}
+
+.day-number {
+    position: absolute;
+    top: 2px;
+    left: 4px;
+    font-weight: bold;
+    font-size: 1rem;
+    z-index: 2;
+    pointer-events: none;
+    color: inherit;
+    background: transparent;
+}
+
+.event {
+    position: absolute;
+    left: 32px; 
+    right: 4px;
+    width: calc(100% - 38px); 
+    min-height: 16px;
+    max-width: 80%;
+    font-size: 0.7rem;
+    border-radius: 6px;
+    padding: 1px 4px;
+    margin: 0;
+    z-index: 1;
+    cursor: pointer;
+    border: 2px solid transparent;
+    background: #007bff22;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    box-sizing: border-box;
+}
+
+.calendar-cell:hover {
+    overflow: auto; 
+}
+
+.event:hover {
+    border-color: #007bff; 
+}
+
+.bg-dark .calendar-table th {
+    border-color: #fff;
+    background-color: #343a40;
+    color: #fff;
+}
+
+.bg-dark .calendar-table td {
+    border-color: #fff;
+    color: #fff;
+}
+
+.bg-dark .calendar-cell {
+    border-color: #fff;
+    color: #fff;
+}
+
+.bg-dark .panel {
+    border-color: #fff;
+    color: #fff;
+    background-color: #222 !important;
+}
+
+.bg-dark .event,
+.bg-dark .event-block {
+    color: #fff !important;
+}
+
+.bg-dark .calendar-header {
+    color: #fff;
+}
+
+.bg-dark a {
+    color: #fff;
+}
+
+body:not(.bg-dark) .calendar-table th {
+    border-color: #000;
+    background-color: #e6e6e6;
+    color: #000;
+}
+
+body:not(.bg-dark) .calendar-table td {
+    border-color: #000;
+    color: #000;
+}
+
+body:not(.bg-dark) .calendar-cell {
+    border-color: #000;
+    color: #000;
+}
+
+body:not(.bg-dark) .panel {
+    border-color: #000;
+    color: #000;
+}
+
+body:not(.bg-dark) .calendar-header {
+    color: #000;
+}
+
+body:not(.bg-dark) a {
+    color: #000;
+}
+
+.arrow {
+    cursor: pointer;
+    padding: 0 20px;
+}
+
+.side-panels {
+    display: flex;
+    flex-direction: column;
+    gap: 2vw; /* Adjust the gap for even spacing */
+    position: absolute;
+    left: 1vw;
+    top: 220px; /* Move down the upcoming reminders to avoid overlap with logo */
+}
+
+.panel {
+    border: 2px solid;
+    padding: 20px;
+    border-radius: 5px;
+    background-color: rgba(255, 255, 255, 0.1);
+    width: 16vw;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    font-family: serif;
+}
+
+#settings-button {
+    position: fixed;
+    top: .5vh;
+    right: 10px;
+    z-index: 1000;
+    border: none;
+    border-radius: 50%;
+    padding: 10px;
+    cursor: pointer;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+#settings-button i {
+    font-size: 20px;
+}
+
+#profile-button {
+    position: fixed;
+    top: .5vh;
+    right: 60px;
+    z-index: 1000;
+    border: none;
+    border-radius: 50%;
+    padding: 10px;
+    cursor: pointer;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    width: 40px;
+}
+
+#profile-button i {
+    font-size: 20px;
+}
+
+#support-button {
+    position: fixed;
+    top: .5vh;
+    right: 110px;
+    z-index: 1000;
+    border: none;
+    border-radius: 50%;
+    padding: 10px;
+    cursor: pointer;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+#support-button i {
+    font-size: 20px;
+}
+
+#report-button {
+    position: fixed;
+    top: .5vh;
+    right: 160px;
+    z-index: 1000;
+    border: none;
+    border-radius: 50%;
+    padding: 10px;
+    cursor: pointer;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+#report-button i {
+    font-size: 20px;
+}
+
+.aside-container {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    position: absolute;
+    left: 1vw;
+    top: 100px;
+    width: 18vw;
+}
+
+.aside-header {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: rgb(255, 255, 255);
+    margin-bottom: 5px;
+}
+
+.clickable-day:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.calendar-cell div {
+    margin-top: 2px;
+}
+
+/* media query for narrow screens like phones and such */
+@media screen and (max-width: 800px) {
+    .calendar-container {
+        display: block;
+        margin-left: 0px;
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+
+    #weekDay {
+        /* stuff here */
+        display : block;
+    }
+
+    #calendarBody {
+        display: block;
+        margin-left: 0; 
+        padding-left: 0;
+        width: 100%; 
+        text-align: left; 
+    }
+
+    #calendarBody tr {
+        display : block;
+    }
+
+    .calendar-table {
+        display: block;
+        width: 100%;
+        height: auto;
+    }
+
+    .calendar-table thead {
+        display: none;
+        /* width : 100%; */
+
+    }
+    .calendar-table thead tr {
+        display: block;
+        width: 100%;
+    }
+
+    .calendar-table thead th {
+        display: block;
+        width: 50%;
+        text-align: left;
+        padding: 10px;
+        box-sizing: border-box;
+        border-bottom: 1px solid #ddd;
+        background-color: #f8f8f8;
+    }
+
+    .calendar-table td {
+        display: block;
+        width: 100%;
+        border: none;
+        border-bottom: 1px solid #ddd;
+        text-align: left;
+        padding: 15px 10px;
+        box-sizing: border-box;
+    }
+
+    .calendar-cell {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 15px 10px;
+        font-size: 1rem;
+    }
+
+    .calendar-cell div {
+        margin-top: 5px;
+    }
+
+    .side-panels,
+    .aside-container {
+        position: static;
+        width: 100%;
+        padding: 0 10px;
+    }
+
+    .panel {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+    #settings-button,
+    #profile-button,
+    #support-button,
+    #report-button {
+        top: auto;
+        bottom: 1vh;
+    }
+    #logo {
+        position: fixed;
+        top: 0vh;
+        right: 1vw;
+        left: auto !important;
+        width: 100px;
+        z-index: 2000;
+    }
+}
+#logo {
+    position: absolute;
+    top: 0vh; /* Move the logo to be visible at the top */
+    left: 1vw;
+    width: 175px; /* Use a fixed width so it doesn't resize with the viewport */
+    height: auto;
+    object-fit: cover;
+    object-position: center;
+}
+
+#upcoming-week {
+  list-style-type: none;
+  padding: 0;
+}
+
+#upcoming-week li {
+  margin-bottom: 10px;
+  border-bottom: 1px solid #ccc;
+  padding-bottom: 10px;
+}
+
+.assignment-title {
+  font-weight: bold;
+  font-size: 1.1em;
+}
+
+.course-name {
+  font-style: italic;
+  color: #969696;
+}
+
+.due-date {
+  color: #888;
+}
+
+#events-container {
+  list-style-type: none;
+  padding: 0;
+}
+
+#events-container li {
+  margin-bottom: 10px;
+  border-bottom: 1px solid #ccc;
+  padding-bottom: 10px;
+}
+
+.history-event-title {
+  font-size: 1.1em;
+}
+.today-cell {
+  background-color: #e0e0e0 !important;
+  border: 2px solid #b0b0b0 !important;
+  color: #222 !important;
+  font-weight: bold;
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 2000;
+    left: 25vw;
+    top: 10vh;
+    width: 50vw;
+    height: 80vh;
+    background-color: #222;
+    border: 2px solid #ccc;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.4);
+    overflow-y: auto;
+    border-radius: 10px;
+  }
+  
+  .modal-content {
+    padding: 20px;
+  }
+  
+  .hourly-view {
+    display: grid;
+    grid-template-rows: repeat(24, 1fr);
+    height: 90%;
+    border-top: 1px solid #555;
+    overflow-y: auto;
+  }
+  
+body:not(.bg-dark) .modal {
+    background-color: #fff;
+    color: #000;
+  }
+  
+  .bg-dark .modal {
+    background-color: #222;
+    color: #fff;
+  }
+  
+  
+  .hour-slot {
+    position: relative;
+    height: 60px;
+    border-bottom: 1px solid #aaa;
+    padding-left: 4px;
+    font-size: 0.85rem;
+  }
+  
+  
+  .event-position-wrapper {
+    z-index: 2;
+  }
+  
+  .event-block {
+    position: absolute;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-size: 0.85em;
+    background-color: #007bff44;
+    border: 1px solid #007bff;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    z-index: 1;
+  }
+  
+  .back-btn {
+    background: none;
+    border: none;
+    color: #007bff;
+    font-size: 1rem;
+    cursor: pointer;
+    margin-bottom: 8px;
+  }
+.bg-dark .event,
+.bg-dark .event-block {
+    color: #fff !important;
+}
+  

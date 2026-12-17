@@ -1,0 +1,15 @@
+.back-button {
+    position: fixed;
+    top: 10px;
+    left: 10px;
+}
+
+h1.text-center {
+    margin-top: 20px;
+}
+
+.container form {
+    max-width: 500px;
+    margin: 0 auto;
+    margin-top: 40px;
+}

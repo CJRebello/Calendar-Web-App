@@ -1,0 +1,35 @@
+body.bg-dark {
+    background-color: #343a40;
+    color: #fff;
+}
+
+.reportContainer {
+    border-color: #fff;
+    color: #fff;
+    padding: 20px;
+    border-radius: 5px;
+    width: 500px;
+    margin: 0 auto;
+}
+
+.centered-heading {
+    color: #fff;
+    text-align: center;
+    margin-top: 0; /* Remove top margin */
+}
+
+body:not(.bg-dark) .reportContainer {
+    border-color: #000;
+    color: #000;
+    background-color: rgba(255, 255, 255, 0.9);
+}
+
+body:not(.bg-dark) .centered-heading {
+    color: #000;
+}
+
+.back-button {
+    position: fixed;
+    top: 10px;
+    left: 10px;
+}

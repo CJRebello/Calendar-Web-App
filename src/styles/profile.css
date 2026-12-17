@@ -1,0 +1,37 @@
+body.bg-dark {
+    background-color: #343a40;
+    color: #fff;
+}
+
+.profileContainer {
+    border-color: #fff;
+    color: #fff;
+    background-color: rgba(52, 58, 64, 0.9);
+}
+
+body:not(.bg-dark) .profileContainer {
+    border-color: #000;
+    color: #000;
+    background-color: rgba(255, 255, 255, 0.9);
+}
+
+/* Ensure text color changes */
+body.bg-dark .profileContainer,
+body.bg-dark .profileContainer * {
+    color: #fff;
+}
+
+body:not(.bg-dark) .profileContainer,
+body:not(.bg-dark) .profileContainer * {
+    color: #000;
+}
+
+.mobile-only { display: none; }
+@media (max-width: 800px) {
+  .desktop-only { display: none !important; }
+  .mobile-only { display: block !important; }
+}
+@media (min-width: 801px) {
+  .desktop-only { display: block !important; }
+  .mobile-only { display: none !important; }
+}
